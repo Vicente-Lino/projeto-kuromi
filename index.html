@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Para o meu amorzinho</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-jQEqmGgWdVA/4DlDg9v6oBizqskDM7+6S33MLDNYwnjYtVk8WwoyHkyS6k+9pJ7NYSyU/CkdVvjzI8eY6Kt3MQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <main class="page">
+    <section class="card" aria-label="Painel principal">
+      <div class="top">
+        <img class="kuromi" src="assets/img/kuromi-top.png" alt="Kuromi" onerror="this.style.display='none'">
+      </div>
+
+      <h1 class="title">Como você está se sentindo hoje ?</h1>
+      <p class="subtitle">Escolha uma opção abaixo</p>
+
+      <div class="row row-mood" role="group" aria-label="Estado de espírito">
+        <button class="pill" data-view="feliz">Feliz</button>
+        <button class="pill" data-view="triste">Triste</button>
+        <button class="pill" data-view="naosei">Indefinido</button>
+      </div>
+
+      <div class="row row-actions" role="group" aria-label="Ações">
+        <button class="pill pill-outline" data-action="conversar">Conversar?</button>
+        <button class="pill pill-outline" data-action="galeria">Galeria de fotos</button>
+      </div>
+
+      <div class="divider"></div>
+
+      <section class="panel" id="panel" aria-live="polite">
+        <div class="panel-inner">
+          <p class="panel-hint">Sempre que precisar de algo, seja para conversar, relembrar momentos, ouvir músicas ou explorar mais, é só chamar ou conferir o conteúdo aqui!</p>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+  <script src="cursor.js"></script>
+</body>
+</html>
